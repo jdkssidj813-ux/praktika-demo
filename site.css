@@ -190,6 +190,7 @@ html[data-input="pointer"] #replace-title:focus {
 }
 
 .main-content-quiz {
+    min-height: calc(100dvh - 108px);
     padding-block: clamp(1.25rem, 3vw, 2.75rem) clamp(3rem, 6vw, 5rem);
 }
 
